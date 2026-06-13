@@ -1,0 +1,176 @@
+# .understandignore — patterns for files/dirs to exclude from analysis
+# Syntax: same as .gitignore (globs, # comments, ! negation, trailing / for dirs)
+# Lines below are suggestions — uncomment to activate.
+# Use ! prefix to force-include something excluded by defaults.
+#
+# Built-in defaults (always excluded unless negated):
+#   node_modules/, .git/, dist/, build/, obj/, *.lock, *.min.js, etc.
+#
+# --- From .gitignore (uncomment to exclude) ---
+
+# *.py[cod]
+# *$py.class
+# *.so
+# .Python
+# develop-eggs/
+# downloads/
+# eggs/
+# .eggs/
+# /lib/
+# /api/lib/
+# /gateway/lib/
+# /scripts/lib/
+# lib64/
+# parts/
+# sdist/
+# var/
+# wheels/
+# share/python-wheels/
+# *.egg-info/
+# .installed.cfg
+# *.egg
+# MANIFEST
+# .env
+# env/
+# ENV/
+# env.bak/
+# venv.bak/
+# .tox/
+# .nox/
+# .coverage
+# .coverage.*
+# .pytest_cache/
+# nosetests.xml
+# coverage.xml
+# *.cover
+# *.py,cover
+# .hypothesis/
+# htmlcov/
+# .mypy_cache/
+# .dmypy.json
+# dmypy.json
+# .pyre/
+# .pytype/
+# .ruff_cache/
+# .pylintrc
+# .ipynb_checkpoints
+# profile_default/
+# ipython_config.py
+# .npm/
+# .yarn/
+# .pnp/
+# .pnp.js
+# yarn-debug.log*
+# yarn-error.log*
+# npm-debug.log*
+# package-lock.json.bak
+# .nuxt/
+# .svelte-kit/
+# .parcel-cache/
+# .env
+# .env.local
+# .env.*.local
+# .env.development
+# .env.production
+# .env.test
+# gateway.yaml
+# config.yaml
+# docker-compose.override.yml
+# gateway.local.yaml
+# config.local.yaml
+# *.pem
+# *.key
+# *.crt
+# *.p12
+# *.pfx
+# secrets/
+# .secrets/
+# .claude/
+# *.swp
+# *.swo
+# *~
+# .project
+# .classpath
+# .settings/
+# *.iml
+# *.ipr
+# *.iws
+# .history/
+# .DS_Store
+# .DS_Store?
+# ._*
+# .Spotlight-V100
+# .Trashes
+# ehthumbs.db
+# Thumbs.db
+# desktop.ini
+# * [0-9].*
+# * [0-9][0-9].*
+# test-corpus/
+# test-results/
+# data/
+# !api/app/data/
+# logs/
+# uploads/
+# postgres-data/
+# redis-data/
+# minio-data/
+# lq-ai-launch/
+# launch-staging/
+# linkedin-*.md
+# issues-staging/
+# docs/PRD_Addendum_Engineering_Discipline.md
+# docs/LaunchPositioning_TwoAxesOfTrust.md
+# .planning/
+# tmp/
+# temp/
+# scratch/
+# *.tmp
+# *.bak
+# *.orig
+# *.draft
+# docs/_build/
+# docs/build/
+# site/
+# *.generated.md
+# .pre-commit-cache/
+# .envrc
+# .direnv/
+# cython_debug/
+# *.local.pem
+# *.local.key
+# localhost.pem
+# localhost.key
+# *.swp
+# *.swo
+# *.swn
+# *.un~
+# .*~
+# *.orig
+# *.rej
+# pip-log.txt
+# pip-delete-this-directory.txt
+# .superpowers/
+# artifacts/
+# ANNOUNCEMENT.md
+# LAUNCH-POST.md
+
+# --- Detected directories (uncomment to exclude) ---
+
+# tests/
+# docs/
+# scripts/
+
+# --- Test file patterns (uncomment to exclude) ---
+
+# *.test.*
+# *.spec.*
+# *.snap
+
+# --- Run-specific exclusions (headless analysis 2026-06-12) ---
+# /web/ is a vendored Open WebUI 0.9.2 fork (upstream); LQ.AI's own platform
+# code lives in api/, gateway/, docs/, deploy/, word-addin/. Test suites
+# excluded for scope on this large repo. Anchored to root.
+/web/
+/api/tests/
+/gateway/tests/

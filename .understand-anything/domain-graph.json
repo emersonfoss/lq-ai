@@ -1,0 +1,1085 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "lq-ai",
+    "languages": [
+      "config",
+      "css",
+      "dockerfile",
+      "example",
+      "html",
+      "javascript",
+      "json",
+      "makefile",
+      "mako",
+      "markdown",
+      "python",
+      "shell",
+      "toml",
+      "tpl",
+      "txt",
+      "typescript",
+      "unknown",
+      "xml",
+      "yaml"
+    ],
+    "frameworks": [
+      "FastAPI",
+      "Uvicorn",
+      "Pydantic",
+      "SQLAlchemy",
+      "Alembic",
+      "Docker",
+      "Helm",
+      "GitHub Actions"
+    ],
+    "description": "LQ.AI — self-hosted, bring-your-own-keys AI platform for legal teams: matter-scoped conversational chat, a four-stage citation engine with character-verifiable citations, an anonymization layer for cloud inference, and open-format workflow skills; FastAPI services (api + inference gateway security boundary) with Alembic migrations, Helm deployment, and a Word add-in. The vendored Open WebUI frontend fork (web/) is excluded from this analysis as upstream. Note: this project has over 100 source files; consider scoping analysis to a subdirectory for faster results.",
+    "analyzedAt": "2026-06-13T01:25:25.344713+00:00",
+    "gitCommitHash": "396e19fc44a86edc0b19f0ba3991efe0437e2032"
+  },
+  "nodes": [
+    {
+      "id": "domain:lq-ai",
+      "type": "domain",
+      "name": "lq-ai",
+      "summary": "LQ.AI — self-hosted, bring-your-own-keys AI platform for legal teams: matter-scoped conversational chat, a four-stage citation engine with character-verifiable citations, an anonymization layer for cloud inference, and open-format workflow skills; FastAPI services (api + inference gateway security boundary) with Alembic migrations, Helm deployment, and a Word add-in. The vendored Open WebUI frontend fork (web/) is excluded from this analysis as upstream. Note: this project has over 100 source files; consider scoping analysis to a subdirectory for faster results.",
+      "tags": [
+        "domain-map"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entities": [],
+        "businessRules": [],
+        "crossDomainInteractions": []
+      }
+    },
+    {
+      "id": "flow:github-source",
+      "type": "flow",
+      "name": ".github Source",
+      "summary": "Files grouped under .github source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:github-source:codeowners",
+      "type": "step",
+      "name": "CODEOWNERS",
+      "filePath": ".github/CODEOWNERS",
+      "summary": "Unknown source file at `.github/CODEOWNERS`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".github/CODEOWNERS",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:understand-anything-source",
+      "type": "flow",
+      "name": ".understand-anything Source",
+      "summary": "Files grouped under .understand-anything source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:understand-anything-source:understandignore",
+      "type": "step",
+      "name": ".understandignore",
+      "filePath": ".understand-anything/.understandignore",
+      "summary": "Unknown source file at `.understand-anything/.understandignore`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": ".understand-anything/.understandignore",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:configuration-and-operations",
+      "type": "flow",
+      "name": "Configuration and Operations",
+      "summary": "Files grouped under configuration and operations for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:env-example",
+      "type": "step",
+      "name": ".env.example",
+      "filePath": ".env.example",
+      "summary": "Configuration file for the config toolchain or runtime at `.env.example`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": ".env.example",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:bug-report-yml",
+      "type": "step",
+      "name": "bug-report.yml",
+      "filePath": ".github/ISSUE_TEMPLATE/bug-report.yml",
+      "summary": "Configuration file for the yaml toolchain or runtime at `.github/ISSUE_TEMPLATE/bug-report.yml`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": ".github/ISSUE_TEMPLATE/bug-report.yml",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:config-yml",
+      "type": "step",
+      "name": "config.yml",
+      "filePath": ".github/ISSUE_TEMPLATE/config.yml",
+      "summary": "Configuration file for the yaml toolchain or runtime at `.github/ISSUE_TEMPLATE/config.yml`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".github/ISSUE_TEMPLATE/config.yml",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:feature-request-yml",
+      "type": "step",
+      "name": "feature-request.yml",
+      "filePath": ".github/ISSUE_TEMPLATE/feature-request.yml",
+      "summary": "Configuration file for the yaml toolchain or runtime at `.github/ISSUE_TEMPLATE/feature-request.yml`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": ".github/ISSUE_TEMPLATE/feature-request.yml",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:security-vulnerability-yml",
+      "type": "step",
+      "name": "security-vulnerability.yml",
+      "filePath": ".github/ISSUE_TEMPLATE/security-vulnerability.yml",
+      "summary": "Configuration file for the yaml toolchain or runtime at `.github/ISSUE_TEMPLATE/security-vulnerability.yml`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".github/ISSUE_TEMPLATE/security-vulnerability.yml",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:documentation",
+      "type": "flow",
+      "name": "Documentation",
+      "summary": "Files grouped under documentation for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:repo-opening-checklist-md",
+      "type": "step",
+      "name": "repo-opening-checklist.md",
+      "filePath": ".github/MAINTAINERS/repo-opening-checklist.md",
+      "summary": "Documentation file covering project context for `.github/MAINTAINERS/repo-opening-checklist.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": ".github/MAINTAINERS/repo-opening-checklist.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:pull-request-template-md",
+      "type": "step",
+      "name": "PULL_REQUEST_TEMPLATE.md",
+      "filePath": ".github/PULL_REQUEST_TEMPLATE.md",
+      "summary": "Documentation file covering project context for `.github/PULL_REQUEST_TEMPLATE.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": ".github/PULL_REQUEST_TEMPLATE.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:claude-md",
+      "type": "step",
+      "name": "CLAUDE.md",
+      "filePath": "CLAUDE.md",
+      "summary": "Documentation file covering project context for `CLAUDE.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "CLAUDE.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:code-of-conduct-md",
+      "type": "step",
+      "name": "CODE_OF_CONDUCT.md",
+      "filePath": "CODE_OF_CONDUCT.md",
+      "summary": "Documentation file covering project context for `CODE_OF_CONDUCT.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "CODE_OF_CONDUCT.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:contributing-md",
+      "type": "step",
+      "name": "CONTRIBUTING.md",
+      "filePath": "CONTRIBUTING.md",
+      "summary": "Documentation file covering project context for `CONTRIBUTING.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "CONTRIBUTING.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:root-source",
+      "type": "flow",
+      "name": "Root Source",
+      "summary": "Files grouped under root source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:root-source:gitmodules",
+      "type": "step",
+      "name": ".gitmodules",
+      "filePath": ".gitmodules",
+      "summary": "Unknown source file at `.gitmodules`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".gitmodules",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:root-source:gateway-yaml-example",
+      "type": "step",
+      "name": "gateway.yaml.example",
+      "filePath": "gateway.yaml.example",
+      "summary": "Example source file at `gateway.yaml.example`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "gateway.yaml.example",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:tests",
+      "type": "flow",
+      "name": "Tests",
+      "summary": "Files grouped under tests for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:pyproject-toml",
+      "type": "step",
+      "name": "pyproject.toml",
+      "filePath": "tests/pyproject.toml",
+      "summary": "Configuration file for the toml toolchain or runtime at `tests/pyproject.toml`.",
+      "tags": [
+        "step",
+        "configuration",
+        "test"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "tests/pyproject.toml",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:init-py",
+      "type": "step",
+      "name": "__init__.py",
+      "filePath": "slack-bridge/tests/__init__.py",
+      "summary": "Python source file at `slack-bridge/tests/__init__.py`.",
+      "tags": [
+        "step",
+        "source",
+        "test",
+        "entry-point"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "slack-bridge/tests/__init__.py",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:conftest-py",
+      "type": "step",
+      "name": "conftest.py",
+      "filePath": "slack-bridge/tests/conftest.py",
+      "summary": "Python source file at `slack-bridge/tests/conftest.py`.",
+      "tags": [
+        "step",
+        "source",
+        "test"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "slack-bridge/tests/conftest.py",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:test-config-py",
+      "type": "step",
+      "name": "test_config.py",
+      "filePath": "slack-bridge/tests/test_config.py",
+      "summary": "Python source file at `slack-bridge/tests/test_config.py` with 3 functions, 3 exports.",
+      "tags": [
+        "step",
+        "source",
+        "test",
+        "functions"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "slack-bridge/tests/test_config.py",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:test-oauth-py",
+      "type": "step",
+      "name": "test_oauth.py",
+      "filePath": "slack-bridge/tests/test_oauth.py",
+      "summary": "Python source file at `slack-bridge/tests/test_oauth.py` with 11 functions, 2 classes, 13 exports.",
+      "tags": [
+        "step",
+        "source",
+        "test",
+        "functions"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "slack-bridge/tests/test_oauth.py",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:api-source",
+      "type": "flow",
+      "name": "api Source",
+      "summary": "Files grouped under api source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:api-source:env-py",
+      "type": "step",
+      "name": "env.py",
+      "filePath": "api/alembic/env.py",
+      "summary": "Alembic migration environment that wires the ORM metadata and database URL for autogenerate and online/offline migration runs.",
+      "tags": [
+        "step",
+        "migration",
+        "alembic",
+        "database"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "api/alembic/env.py",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:api-source:script-py-mako",
+      "type": "step",
+      "name": "script.py.mako",
+      "filePath": "api/alembic/script.py.mako",
+      "summary": "Mako source file at `api/alembic/script.py.mako`.",
+      "tags": [
+        "step",
+        "source",
+        "api-handler"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "api/alembic/script.py.mako",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:api-source:gitkeep",
+      "type": "step",
+      "name": ".gitkeep",
+      "filePath": "api/alembic/versions/.gitkeep",
+      "summary": "Unknown source file at `api/alembic/versions/.gitkeep`.",
+      "tags": [
+        "step",
+        "source",
+        "api-handler"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "api/alembic/versions/.gitkeep",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:api-source:0001-initial-py",
+      "type": "step",
+      "name": "0001_initial.py",
+      "filePath": "api/alembic/versions/0001_initial.py",
+      "summary": "Python source file at `api/alembic/versions/0001_initial.py` with 2 functions, 2 exports.",
+      "tags": [
+        "step",
+        "source",
+        "api-handler",
+        "functions"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "api/alembic/versions/0001_initial.py",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:api-source:0002-add-must-change-password-py",
+      "type": "step",
+      "name": "0002_add_must_change_password.py",
+      "filePath": "api/alembic/versions/0002_add_must_change_password.py",
+      "summary": "Python source file at `api/alembic/versions/0002_add_must_change_password.py` with 2 functions, 2 exports.",
+      "tags": [
+        "step",
+        "source",
+        "api-handler",
+        "functions"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "api/alembic/versions/0002_add_must_change_password.py",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:deploy-source",
+      "type": "flow",
+      "name": "deploy Source",
+      "summary": "Files grouped under deploy source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:deploy-source:helmignore",
+      "type": "step",
+      "name": ".helmignore",
+      "filePath": "deploy/helm/lq-ai/.helmignore",
+      "summary": "Unknown source file at `deploy/helm/lq-ai/.helmignore`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "deploy/helm/lq-ai/.helmignore",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:deploy-source:helpers-tpl",
+      "type": "step",
+      "name": "_helpers.tpl",
+      "filePath": "deploy/helm/lq-ai/templates/_helpers.tpl",
+      "summary": "Tpl source file at `deploy/helm/lq-ai/templates/_helpers.tpl`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "deploy/helm/lq-ai/templates/_helpers.tpl",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:docs-source",
+      "type": "flow",
+      "name": "docs Source",
+      "summary": "Files grouped under docs source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:docs-source:render-py",
+      "type": "step",
+      "name": "render.py",
+      "filePath": "docs/quickstart/sample-msas/render.py",
+      "summary": "Python source file at `docs/quickstart/sample-msas/render.py` with 2 functions, 2 exports.",
+      "tags": [
+        "step",
+        "source",
+        "functions",
+        "exports"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "docs/quickstart/sample-msas/render.py",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:gateway-source",
+      "type": "flow",
+      "name": "gateway Source",
+      "summary": "Files grouped under gateway source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:gateway-source:init-py",
+      "type": "step",
+      "name": "__init__.py",
+      "filePath": "gateway/app/__init__.py",
+      "summary": "Package marker for the gateway application module.",
+      "tags": [
+        "step",
+        "entry-point",
+        "package",
+        "gateway"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "gateway/app/__init__.py",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:gateway-source:init-py",
+      "type": "step",
+      "name": "__init__.py",
+      "filePath": "gateway/app/anonymization/__init__.py",
+      "summary": "Package barrel for the anonymization subsystem, re-exporting the pseudonym mapper.",
+      "tags": [
+        "step",
+        "entry-point",
+        "barrel",
+        "anonymization"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "gateway/app/anonymization/__init__.py",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:gateway-source:engine-py",
+      "type": "step",
+      "name": "engine.py",
+      "filePath": "gateway/app/anonymization/engine.py",
+      "summary": "Core anonymization engine that detects sensitive entities via a Presidio-style analyzer and pseudonymizes or rehydrates text using a per-request mapper.",
+      "tags": [
+        "step",
+        "anonymization",
+        "security",
+        "pii"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "gateway/app/anonymization/engine.py",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:gateway-source:mapper-py",
+      "type": "step",
+      "name": "mapper.py",
+      "filePath": "gateway/app/anonymization/mapper.py",
+      "summary": "Maintains the bidirectional mapping between real entity values and their per-request pseudonyms, supporting assignment, counts, and reverse lookup.",
+      "tags": [
+        "step",
+        "anonymization",
+        "security",
+        "mapping"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "gateway/app/anonymization/mapper.py",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:gateway-source:middleware-py",
+      "type": "step",
+      "name": "middleware.py",
+      "filePath": "gateway/app/anonymization/middleware.py",
+      "summary": "Request/response anonymization middleware that pseudonymizes outbound chat payloads and rehydrates model responses, including a streaming rehydrator for SSE.",
+      "tags": [
+        "step",
+        "anonymization",
+        "security",
+        "middleware"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "gateway/app/anonymization/middleware.py",
+        "entryType": "manual"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "domain:lq-ai",
+      "target": "flow:github-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:github-source",
+      "target": "step:github-source:codeowners",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lq-ai",
+      "target": "flow:understand-anything-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:understand-anything-source",
+      "target": "step:understand-anything-source:understandignore",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lq-ai",
+      "target": "flow:configuration-and-operations",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:env-example",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:bug-report-yml",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:config-yml",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:feature-request-yml",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:security-vulnerability-yml",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lq-ai",
+      "target": "flow:documentation",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:repo-opening-checklist-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:pull-request-template-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:claude-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:code-of-conduct-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:contributing-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lq-ai",
+      "target": "flow:root-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:root-source",
+      "target": "step:root-source:gitmodules",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:root-source",
+      "target": "step:root-source:gateway-yaml-example",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lq-ai",
+      "target": "flow:tests",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:pyproject-toml",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:init-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:conftest-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:test-config-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:test-oauth-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lq-ai",
+      "target": "flow:api-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:api-source",
+      "target": "step:api-source:env-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:api-source",
+      "target": "step:api-source:script-py-mako",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:api-source",
+      "target": "step:api-source:gitkeep",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:api-source",
+      "target": "step:api-source:0001-initial-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:api-source",
+      "target": "step:api-source:0002-add-must-change-password-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lq-ai",
+      "target": "flow:deploy-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:deploy-source",
+      "target": "step:deploy-source:helmignore",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:deploy-source",
+      "target": "step:deploy-source:helpers-tpl",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lq-ai",
+      "target": "flow:docs-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:docs-source",
+      "target": "step:docs-source:render-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lq-ai",
+      "target": "flow:gateway-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:gateway-source",
+      "target": "step:gateway-source:init-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:gateway-source",
+      "target": "step:gateway-source:init-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:gateway-source",
+      "target": "step:gateway-source:engine-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:gateway-source",
+      "target": "step:gateway-source:mapper-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:gateway-source",
+      "target": "step:gateway-source:middleware-py",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:domain-flows",
+      "name": "Domain Flows",
+      "description": "Domain, flow, and step nodes derived from the repository knowledge graph.",
+      "nodeIds": [
+        "domain:lq-ai",
+        "flow:github-source",
+        "step:github-source:codeowners",
+        "flow:understand-anything-source",
+        "step:understand-anything-source:understandignore",
+        "flow:configuration-and-operations",
+        "step:configuration-and-operations:env-example",
+        "step:configuration-and-operations:bug-report-yml",
+        "step:configuration-and-operations:config-yml",
+        "step:configuration-and-operations:feature-request-yml",
+        "step:configuration-and-operations:security-vulnerability-yml",
+        "flow:documentation",
+        "step:documentation:repo-opening-checklist-md",
+        "step:documentation:pull-request-template-md",
+        "step:documentation:claude-md",
+        "step:documentation:code-of-conduct-md",
+        "step:documentation:contributing-md",
+        "flow:root-source",
+        "step:root-source:gitmodules",
+        "step:root-source:gateway-yaml-example",
+        "flow:tests",
+        "step:tests:pyproject-toml",
+        "step:tests:init-py",
+        "step:tests:conftest-py",
+        "step:tests:test-config-py",
+        "step:tests:test-oauth-py",
+        "flow:api-source",
+        "step:api-source:env-py",
+        "step:api-source:script-py-mako",
+        "step:api-source:gitkeep",
+        "step:api-source:0001-initial-py",
+        "step:api-source:0002-add-must-change-password-py",
+        "flow:deploy-source",
+        "step:deploy-source:helmignore",
+        "step:deploy-source:helpers-tpl",
+        "flow:docs-source",
+        "step:docs-source:render-py",
+        "flow:gateway-source",
+        "step:gateway-source:init-py",
+        "step:gateway-source:init-py",
+        "step:gateway-source:engine-py",
+        "step:gateway-source:mapper-py",
+        "step:gateway-source:middleware-py"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Domain Overview",
+      "description": "Top-level domain and derived flows for this repository.",
+      "nodeIds": [
+        "domain:lq-ai"
+      ]
+    }
+  ]
+}
